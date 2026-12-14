@@ -1,0 +1,270 @@
+Build started at 2026-12-14T23:11:24.337807
+Main binary: /usr/bin/python3
+Build Options: 
+Python system: Linux
+The Meson build system
+Version: 1.9.1
+Source dir: /home/kitty/be/Raylet
+Build dir: /home/kitty/be/Raylet/build
+Build type: native build
+Project name: raylet
+Project version: 0.1.0
+-----------
+Detecting compiler via: `cc --version` -> 0
+stdout:
+clang version 23.1.6
+Target: x86_64-chimera-linux-musl
+Thread model: posix
+InstalledDir: /usr/lib/llvm23/bin
+-----------
+Running command: -x c -E -dM -
+-----
+-----------
+Detecting linker via: `cc -Wl,--version` -> 0
+stdout:
+LLD 23.1.6 (compatible with GNU linkers)
+-----------
+-----------
+Detecting LLD linker via: `cc -Wl,-v` -> 1
+stdout:
+LLD 23.1.6 (compatible with GNU linkers)
+-----------
+stderr:
+x86_64-chimera-linux-musl-ld: error: undefined symbol: main
+>>> referenced by crt1.c:18 (../crt/crt1.c:18)
+>>>               /lib/Scrt1.o:(_start_c)
+cc: error: linker command failed with exit code 1 (use -v to see invocation)
+-----------
+Sanity testing C compiler: cc
+Is cross compiler: False.
+Sanity check compiler command line: cc sanitycheckc.c -o sanitycheckc.exe -D_FILE_OFFSET_BITS=64
+Sanity check compile stdout:
+
+-----
+Sanity check compile stderr:
+
+-----
+Running test binary command:  /home/kitty/be/Raylet/build/meson-private/sanitycheckc.exe
+-----------
+Sanity check: `/home/kitty/be/Raylet/build/meson-private/sanitycheckc.exe` -> 0
+C compiler for the host machine: cc (clang 23.1.6 "clang version 23.1.6")
+C linker for the host machine: cc ld.lld 23.1.6
+-----------
+Detecting archiver via: `llvm-ar-23 --version` -> 0
+stdout:
+LLVM (http://llvm.org/):
+  LLVM version 23.1.6
+  Optimized build.
+-----------
+-----------
+Detecting compiler via: `cc --version` -> 0
+stdout:
+clang version 23.1.6
+Target: x86_64-chimera-linux-musl
+Thread model: posix
+InstalledDir: /usr/lib/llvm23/bin
+-----------
+Running command: -x c -E -dM -
+-----
+-----------
+Detecting linker via: `cc -Wl,--version` -> 0
+stdout:
+LLD 23.1.6 (compatible with GNU linkers)
+-----------
+-----------
+Detecting LLD linker via: `cc -Wl,-v` -> 1
+stdout:
+LLD 23.1.6 (compatible with GNU linkers)
+-----------
+stderr:
+x86_64-chimera-linux-musl-ld: error: undefined symbol: main
+>>> referenced by crt1.c:18 (../crt/crt1.c:18)
+>>>               /lib/Scrt1.o:(_start_c)
+cc: error: linker command failed with exit code 1 (use -v to see invocation)
+-----------
+Sanity testing C compiler: cc
+Is cross compiler: False.
+Sanity check compiler command line: cc sanitycheckc.c -o sanitycheckc.exe -D_FILE_OFFSET_BITS=64
+Sanity check compile stdout:
+
+-----
+Sanity check compile stderr:
+
+-----
+Running test binary command:  /home/kitty/be/Raylet/build/meson-private/sanitycheckc.exe
+-----------
+Sanity check: `/home/kitty/be/Raylet/build/meson-private/sanitycheckc.exe` -> 0
+C compiler for the build machine: cc (clang 23.1.6 "clang version 23.1.6")
+C linker for the build machine: cc ld.lld 23.1.6
+-----------
+Detecting archiver via: `llvm-ar-23 --version` -> 0
+stdout:
+LLVM (http://llvm.org/):
+  LLVM version 23.1.6
+  Optimized build.
+-----------
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Target machine cpu family: x86_64
+Target machine cpu: x86_64
+Pkg-config binary missing from cross or native file, or env var undefined.
+Trying a default Pkg-config fallback at pkg-config
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Determining dependency 'gtk4' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion gtk4` -> 0
+stdout:
+4.24.1
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags gtk4` -> 0
+stdout:
+-I/usr/include/gtk-4.0 -I/usr/include/pango-1.0 -I/usr/include/fribidi -I/usr/include/harfbuzz -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/glycin-2 -I/usr/include/cairo -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/graphene-1.0 -I/usr/lib/graphene-1.0/include -mfpmath=sse -msse -msse2 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -DWITH_GZFILEOP -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/sysprof-6 -pthread
+-----------
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs gtk4` -> 0
+stdout:
+-L/usr/lib -lgtk-4 -lpangocairo-1.0 -lpango-1.0 -lgdk_pixbuf-2.0 -lcairo-gobject -lcairo -lharfbuzz -lvulkan -lgraphene-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs gtk4` -> 0
+stdout:
+-lgtk-4 -lpangocairo-1.0 -lpango-1.0 -lgdk_pixbuf-2.0 -lcairo-gobject -lcairo -lharfbuzz -lvulkan -lgraphene-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0
+-----------
+Running compile:
+Working directory:  /home/kitty/be/Raylet/build/meson-private/tmptr_l_ld1
+Code:
+
+        #include<stddef.h>
+        #include<stdio.h>
+        int main(void) {
+            printf("%ld\n", (long)(sizeof(void *)));
+            return 0;
+        }
+-----------
+Command line: `cc /home/kitty/be/Raylet/build/meson-private/tmptr_l_ld1/testfile.c -o /home/kitty/be/Raylet/build/meson-private/tmptr_l_ld1/output.exe -D_FILE_OFFSET_BITS=64 -O0 -Werror=implicit-function-declaration` -> 0
+Program stdout:
+
+8
+
+Program stderr:
+
+
+Running compile:
+Working directory:  /home/kitty/be/Raylet/build/meson-private/tmp8n44hkve
+Code:
+
+-----------
+Command line: `cc /home/kitty/be/Raylet/build/meson-private/tmp8n44hkve/testfile.c -o /home/kitty/be/Raylet/build/meson-private/tmp8n44hkve/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -Werror=implicit-function-declaration -Werror=unknown-warning-option -Werror=unused-command-line-argument -Werror=ignored-optimization-argument --print-search-dirs` -> 0
+stdout:
+programs: =/usr/lib/llvm23/bin
+libraries: =/usr/lib/llvm23/lib/clang/23:/usr/lib/llvm23/lib/clang/23/lib/x86_64-chimera-linux-musl:/lib/:/lib/../lib64:/usr/lib/:/usr/lib64:/lib:/usr/lib
+-----------
+Run-time dependency gtk4 found: YES 4.24.1
+Determining dependency 'libadwaita-1' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion libadwaita-1` -> 0
+stdout:
+1.10.0
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags libadwaita-1` -> 0
+stdout:
+-I/usr/include/libadwaita-1 -I/usr/include/gtk-4.0 -I/usr/include/pango-1.0 -I/usr/include/harfbuzz -I/usr/include/gdk-pixbuf-2.0 -I/usr/include/glycin-2 -I/usr/include/cairo -I/usr/include/freetype2 -I/usr/include/libpng16 -I/usr/include/pixman-1 -I/usr/include/graphene-1.0 -I/usr/lib/graphene-1.0/include -mfpmath=sse -msse -msse2 -I/usr/include/fribidi -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -DWITH_GZFILEOP -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/sysprof-6 -pthread
+-----------
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs libadwaita-1` -> 0
+stdout:
+-L/usr/lib -ladwaita-1 -lgtk-4 -lpangocairo-1.0 -lpango-1.0 -lgdk_pixbuf-2.0 -lcairo-gobject -lcairo -lharfbuzz -lvulkan -lgraphene-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs libadwaita-1` -> 0
+stdout:
+-ladwaita-1 -lgtk-4 -lpangocairo-1.0 -lpango-1.0 -lgdk_pixbuf-2.0 -lcairo-gobject -lcairo -lharfbuzz -lvulkan -lgraphene-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0
+-----------
+Run-time dependency libadwaita-1 found: YES 1.10.0
+Determining dependency 'json-glib-1.0' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion json-glib-1.0` -> 0
+stdout:
+1.10.8
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags json-glib-1.0` -> 0
+stdout:
+-I/usr/include/json-glib-1.0 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -DWITH_GZFILEOP -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/sysprof-6 -pthread
+-----------
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs json-glib-1.0` -> 0
+stdout:
+-L/usr/lib -ljson-glib-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs json-glib-1.0` -> 0
+stdout:
+-ljson-glib-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0
+-----------
+Run-time dependency json-glib-1.0 found: YES 1.10.8
+Determining dependency 'libsoup-3.0' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion libsoup-3.0` -> 0
+stdout:
+3.6.6
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags libsoup-3.0` -> 0
+stdout:
+-I/usr/include/libsoup-3.0 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/sysprof-6 -pthread -DWITH_GZFILEOP
+-----------
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs libsoup-3.0` -> 0
+stdout:
+-L/usr/lib -lsoup-3.0 -lgio-2.0 -lgobject-2.0 -lgmodule-2.0 -pthread -lglib-2.0
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs libsoup-3.0` -> 0
+stdout:
+-lsoup-3.0 -lgio-2.0 -lgobject-2.0 -lgmodule-2.0 -pthread -lglib-2.0
+-----------
+Run-time dependency libsoup-3.0 found: YES 3.6.6
+Build targets in project: 1
+
+Found ninja-1.13.2 at /usr/bin/ninja
