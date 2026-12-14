@@ -43,7 +43,7 @@
 ## Быстрая установка
 
 ```sh
-git clone [https://github.com/Fkinaas-md/Raylet.git](https://github.com/Fkinaas-md/Raylet.git)
+git clone https://github.com/Fkinaas-md/Raylet
 cd Raylet
 chmod +x install.sh
 ./install.sh
