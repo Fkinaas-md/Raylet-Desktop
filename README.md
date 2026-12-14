@@ -14,15 +14,18 @@
 
 ## Скриншоты
 
-<p align="center">
-  <img src="screenshots/main.png" alt="Главное окно Raylet" width="280" />
-  <img src="screenshots/settings.png" alt="Настройки Raylet" width="280" />
-  <img src="screenshots/logs.png" alt="Логи Raylet и Xray" width="280" />
-</p>
+<div align="center">
 
-<p align="center">
-  <sub>Главное окно • Настройки и Anti-DPI • Журнал клиента и Xray</sub>
-</p>
+<img src="screenshots/main.png" alt="Главное окно Raylet" width="600" /><br>
+<sub>Главное окно и список серверов</sub>
+
+<img src="screenshots/settings.png" alt="Настройки Raylet" width="400" /><br>
+<sub>Настройки маршрутизации, DNS и Anti-DPI</sub>
+
+<img src="screenshots/logs.png" alt="Логи Raylet и Xray" width="1000" /><br>
+<sub>Журнал клиента и ядра Xray</sub>
+
+</div>
 
 ---
 
@@ -40,7 +43,7 @@
 ## Быстрая установка
 
 ```sh
-git clone https://github.com/Fkinaas-md/Raylet
+git clone [https://github.com/Fkinaas-md/Raylet.git](https://github.com/Fkinaas-md/Raylet.git)
 cd Raylet
 chmod +x install.sh
 ./install.sh
@@ -64,4 +67,4 @@ sudo ninja -C build install
 
 ## Лицензия
 
-MIT License. См. файл `LICENSE`.
+GPL-3.0. См. файл `LICENSE`.
