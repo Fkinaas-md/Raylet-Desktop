@@ -2,7 +2,7 @@
 set -eu
 unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY all_proxy ALL_PROXY
 
-# 1. Выбор утилиты повышения прав (doas для Chimera/OpenBSD, sudo для остальных)
+# 1. Выбор утилиты повышения прав (doas для Chimera/Void/OpenBSD, sudo для остальных)
 if [ "$(id -u)" -eq 0 ]; then
     ELEV=""
 elif command -v doas >/dev/null 2>&1; then
@@ -18,7 +18,11 @@ fi
 echo "[1/4] Установка системных зависимостей..."
 if command -v apk >/dev/null 2>&1; then
     $ELEV apk add --no-cache meson ninja clang lld pkgconf \
-        gtk4-devel libadwaita-devel json-glib-devel libsoup-devel \
+        gtk4-devel libadwaita-devel json-glib-devel libsoup3-devel \
+        curl unzip ca-certificates
+elif command -v xbps-install >/dev/null 2>&1; then
+    $ELEV xbps-install -Sy meson ninja gcc pkg-config \
+        gtk4-devel libadwaita-devel json-glib-devel libsoup3-devel \
         curl unzip ca-certificates
 elif command -v pacman >/dev/null 2>&1; then
     $ELEV pacman -S --needed --noconfirm meson ninja base-devel pkgconf \
